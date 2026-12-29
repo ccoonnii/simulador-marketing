@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Simulador de asignación de presupuesto para una campaña de Marketing digital. Caso práctico de Constanza Alvarenga.">
+<meta name="theme-color" content="#153148">
+<title>Mi decisión de inversión | Constanza Alvarenga</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="nav-inner">
+    <a href="#inicio" class="brand" aria-label="Inicio de Constanza Alvarenga">
+      <span class="mark">CA</span><span><strong>Constanza Alvarenga</strong><small>Portfolio de Finanzas y Marketing</small></span>
+    </a>
+    <a class="nav-link" href="#criterio">Criterio de inversión</a>
+    <button class="secondary top-download" id="download" type="button">Exportar escenario</button>
+  </div>
+</header>
+<main id="inicio" class="shell">
+  <section class="intro">
+    <div>
+      <span class="eyebrow">CASO PRÁCTICO · PLANIFICACIÓN PRESUPUESTARIA</span>
+      <h1>¿Cómo invertirías<br class="desktop-break"> <span>$1 millón en Marketing?</span></h1>
+      <p>Mi propuesta para una campaña digital de una marca ficticia de bebidas sin alcohol en Argentina. Cambiá los montos y compará las consecuencias de tu decisión.</p>
+      <div class="case-details"><span><strong>Público:</strong> 20–40 años</span><span><strong>Duración:</strong> 30 días</span><span><strong>Objetivo:</strong> notoriedad y consideración</span></div>
+    </div>
+    <aside class="original-brief">
+      <div class="brief-title"><span class="brief-mark">CA</span><div><strong>Mi propuesta original</strong><small>Escenario de referencia</small></div></div>
+      <p>Priorizar Instagram y streaming por igual, reforzar la presencia en dispositivos móviles y mantener una reserva para optimizar la campaña.</p>
+      <div class="brief-bar" aria-label="30% Instagram, 30% streaming, 25% display, 10% YouTube, 5% reserva"><span style="width:30%;background:#294c68"></span><span style="width:30%;background:#437e9c"></span><span style="width:25%;background:#21867f"></span><span style="width:10%;background:#8396a9"></span><span style="width:5%;background:#d5a753"></span></div>
+    </aside>
+  </section>
+  <section class="workspace" aria-label="Simulador de inversión">
+    <div class="section-head">
+      <div><h2>Simulador de presupuesto</h2><p>Escenario editable, importes en pesos argentinos.</p></div>
+      <button type="button" class="secondary" id="reset"><span class="reset-icon" aria-hidden="true">↻</span> Restablecer propuesta</button>
+    </div>
+    <div class="metrics" aria-label="Indicadores de presupuesto">
+      <div class="metric budget-metric"><label for="budget">Presupuesto inicial <span class="edit-label">Editable</span></label><div class="budget-field"><span>$</span><input id="budget" type="number" inputmode="numeric" min="0" max="1000000000" step="1000" value="1000000" aria-describedby="budget-hint"></div><small id="budget-hint">Monto disponible para distribuir</small></div>
+      <div class="metric"><span class="metric-label">Inversión en medios</span><strong id="media-value">$950.000</strong><small id="media-pct">95% del presupuesto</small></div>
+      <div class="metric"><span class="metric-label">Reserva de optimización</span><strong id="reserve-value">$50.000</strong><small id="reserve-pct">5% sin comprometer</small></div>
+      <div class="metric balance-metric" id="balance-card"><span class="metric-label">Saldo sin asignar</span><strong id="balance-value">$0</strong><small id="balance-hint">Todo el presupuesto asignado</small></div>
+    </div>
+    <div class="status status-ok" id="status" role="status" aria-live="polite"><span class="status-icon" aria-hidden="true">✓</span><div><strong id="status-title">Presupuesto equilibrado</strong><span id="status-detail">Inversión en medios y reserva suman $1.000.000.</span></div><span id="assigned-pct" class="assigned-percent">100%</span></div>
+    <div class="dashboard-grid">
+      <section class="panel controls" aria-label="Asignar presupuesto por actividad">
+        <div class="panel-head"><div><h3>Asigná los recursos</h3><p>Ingresá un importe o mové el control deslizante.</p></div></div>
+        <div id="channel-controls"></div>
+        <div class="controls-footer"><button id="proportional" class="secondary" type="button">Aplicar proporciones originales</button><p>Distribuye el presupuesto vigente respetando el 30/30/25/10/5 de mi propuesta.</p></div>
+      </section>
+      <div class="visuals">
+        <section class="panel chart-panel" aria-label="Gráfico de distribución">
+          <div class="panel-head"><div><h3>Distribución de la inversión</h3><p>Participación sobre el total asignado.</p></div></div>
+          <div class="donut-layout">
+            <div id="donut" class="donut" role="img" aria-label="Distribución porcentual de inversión"><div class="donut-core"><span>Total asignado</span><strong id="donut-total">$1.000.000</strong></div></div>
+            <ul class="legend" id="legend"></ul>
+          </div>
+        </section>
+        <section class="panel chart-panel bar-panel" aria-label="Gráfico de barras de inversiones por actividad">
+          <div class="panel-head"><div><h3>Inversión por actividad</h3><p>Monto en ARS y porcentaje del presupuesto inicial.</p></div></div>
+          <div id="bars" class="bars"></div>
+          <div class="axis-label"><span>$0</span><span id="axis-max">$1.000.000</span></div>
+        </section>
+      </div>
+    </div>
+    <section class="panel rationale" id="criterio">
+      <div class="panel-head"><div><h2>Mi criterio de inversión</h2><p>La distribución original responde a una estrategia de alcance y afinidad con el público objetivo. La reserva no se compromete hasta medir resultados.</p></div></div>
+      <div class="rationale-grid" id="rationale"></div>
+      <div class="decision"><div class="decision-icon" aria-hidden="true">✓</div><div><strong>Evaluación de la campaña</strong><p>Compararía el alcance, las visualizaciones y las visitas atribuibles. Reasignaría el 5% reservado solo después de revisar los resultados y los costos por canal.</p></div></div>
+    </section>
+    <details class="context"><summary>Supuestos y fuentes de contexto</summary><p>Campaña hipotética de 30 días en Argentina, público de 20 a 40 años. Los importes son decisiones de planificación, no tarifas de medios ni resultados observados. La pauta de YouTube y las integraciones con creadores se consideran compras distintas; display móvil corresponde a banners en aplicaciones y sitios fuera de esas compras.</p><p>Contexto de medios digitales: <a href="https://datareportal.com/reports/digital-2027-argentina" target="_blank" rel="noopener noreferrer">DataReportal — Digital 2027: Argentina</a>, <a href="https://uade.edu.ar/media/xndbif4l/informe-cis-observatorio-de-medios-y-entretenimiento-subir.pdf" target="_blank" rel="noopener noreferrer">UADE — Informe CIS de medios y entretenimiento, 2026</a>. Las fuentes justifican explorar estos formatos, no determinan los montos.</p></details>
+  </section>
+</main>
+<footer><div class="footer-inner"><span><strong>Constanza Alvarenga</strong> · Portfolio profesional</span><span>Caso simulado · Importes ficticios · Herramienta creada con apoyo de IA</span></div></footer>
+<script src="app.js" defer></script>
+</body>
+</html>
