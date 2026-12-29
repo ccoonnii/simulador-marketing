@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Simulador de asignación de presupuesto para una campaña de Marketing digital. Caso práctico de Constanza Alvarenga.">
+<meta name="theme-color" content="#153148">
+<title>Mi decisión de inversión | Constanza Alvarenga</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20fill%3D%22%23153148%22%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2213%22%2F%3E%3Ctext%20x%3D%2232%22%20y%3D%2240%22%20text-anchor%3D%22middle%22%20font-family%3D%22sans-serif%22%20font-size%3D%2225%22%20font-weight%3D%22700%22%20fill%3D%22%23fff%22%3ECA%3C%2Ftext%3E%3C%2Fsvg%3E%0A" type="image/svg+xml">
+<style>
+:root{--navy:#153148;--ink:#19364b;--sub:#576e80;--blue:#294c68;--teal:#21867f;--canvas:#f1f5f7;--edge:#dce5eb;--white:#fff;--orange:#ae6c25;--danger:#b33b43;}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--canvas);color:var(--ink);font:16px/1.5 Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}button,input{font:inherit}button,a,input,summary{touch-action:manipulation}a{color:inherit}button{cursor:pointer}button:focus-visible,a:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #70b6ca;outline-offset:3px}button{transition:background .15s,border .15s,transform .15s}button:active{transform:translateY(1px)}
+.topbar{background:var(--navy);color:#fff}.nav-inner{max-width:1440px;margin:auto;padding:16px 32px;display:flex;align-items:center;gap:26px}.brand{display:flex;align-items:center;gap:12px;text-decoration:none;flex:1;min-width:0}.mark{display:grid;place-items:center;width:44px;height:44px;border:1px solid #66879a;background:#23435b;border-radius:10px;font-size:17px;font-weight:750;letter-spacing:.02em;flex:none}.brand strong{display:block;font-size:16px;font-weight:650}.brand small{display:block;color:#bcd1dd;font-size:13px}.nav-link{font-size:14px;color:#d9e7ee;text-decoration:none}.nav-link:hover{text-decoration:underline}.secondary{display:inline-flex;justify-content:center;gap:7px;align-items:center;border:1px solid #becdd7;background:white;color:var(--ink);border-radius:8px;padding:10px 15px;font-size:14px;font-weight:650;white-space:nowrap}.secondary:hover{background:#eef4f7;border-color:#8ba2b3}.top-download{background:#24445a;color:#fff;border-color:#648498}.top-download:hover{background:#365970;border-color:#a1c2d2}
+.shell{max-width:1440px;margin:auto;padding:32px 32px 28px}.intro{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(290px,0.75fr);gap:32px;align-items:center;margin-bottom:34px}.eyebrow{display:inline-block;color:#327e82;font-size:12px;font-weight:750;letter-spacing:.075em;margin-bottom:12px}.intro h1{font-size:clamp(33px,4vw,51px);line-height:1.06;letter-spacing:-.04em;margin:0 0 14px;font-weight:760;max-width:810px}.intro h1 span{color:#326b8a}.intro p{margin:0;color:var(--sub);max-width:760px;font-size:16px}.case-details{display:flex;flex-wrap:wrap;column-gap:16px;row-gap:5px;margin-top:16px;font-size:14px;color:#4e6577}.case-details strong{color:var(--ink)}.original-brief{background:#e5eef2;border:1px solid #d2e1e8;padding:22px 24px;border-radius:15px;min-width:0}.brief-title{display:flex;align-items:center;gap:10px;margin-bottom:12px}.brief-mark{background:#d2e5eb;color:#32647d;border:1px solid #c1d6e1;display:grid;place-items:center;width:41px;height:41px;border-radius:9px;font-weight:750}.brief-title strong{display:block;font-size:15px}.brief-title small{color:var(--sub);font-size:13px}.original-brief p{font-size:14px;line-height:1.55}.brief-bar{display:flex;overflow:hidden;height:9px;border-radius:6px;margin-top:17px}
+.section-head{display:flex;justify-content:space-between;align-items:end;gap:15px;margin-bottom:15px}.section-head h2,.panel-head h2{font-size:24px;font-weight:730;letter-spacing:-.025em;line-height:1.2;margin:0}.section-head p,.panel-head p{font-size:14px;color:var(--sub);margin:5px 0 0}.reset-icon{font-size:20px;line-height:1}
+.metrics{display:grid;grid-template-columns:1.15fr 1fr 1fr 1fr;gap:12px}.metric{background:white;border:1px solid var(--edge);border-radius:12px;padding:18px 18px 16px;min-width:0;min-height:126px;display:flex;flex-direction:column;justify-content:center;box-shadow:0 2px 8px #15314806}.metric-label,.metric label{display: flex;align-items:center;gap:7px;font-weight:600;font-size:13px;color:#506b7d;min-height:20px}.metric strong{font-size:clamp(23px,2.7vw,31px);letter-spacing:-.035em;line-height:1.2;margin-top:8px;white-space:nowrap;font-variant-numeric:tabular-nums}.metric small{font-size:13px;color:var(--sub);margin-top:6px}.budget-metric{border-color:#90b5c5}.edit-label{font-size:11px;color:#327e82;background:#e2f2ef;border-radius:4px;padding:2px 5px;font-weight:700;text-transform:uppercase;letter-spacing:.03em}.budget-field{display:flex;align-items:center;margin-top:6px;background:#f5fafb;border:1px solid #c8dce4;border-radius:7px;padding:3px 8px;min-width:0;font-size:clamp(20px,2.4vw,28px);font-weight:740;line-height:1.25;letter-spacing:-.025em}.budget-field span{color:#56758a}.budget-field input{min-width:0;width:100%;max-width:100%;border:0;outline:none;background:transparent;color:var(--navy);font-variant-numeric:tabular-nums;letter-spacing:-.025em;padding:0 2px}.budget-field:focus-within{outline:2px solid #6aa8bd;outline-offset:2px}.budget-field input:focus-visible{outline:none}.metric.negative{border-color:#deb0b3;background:#fff5f5}.metric.negative strong{color:var(--danger)}.metric.positive strong{color:#16736c}
+.status{margin:12px 0 17px;padding:13px 16px;border-radius:9px;border:1px solid;display:flex;gap:12px;align-items:center;min-height:64px}.status-ok{background:#edf6f2;border-color:#c6e4d7;color:#23634d}.status-open{background:#edf4fa;border-color:#cbdde9;color:#305b80}.status-over{background:#fff0ef;border-color:#edc6c5;color:#a43841}.status-empty{background:#fff7e7;border-color:#efdcb7;color:#8b5f10}.status-icon{border:1px solid currentColor;width:23px;height:23px;border-radius:50%;display:grid;place-items:center;font-weight:700;flex:none;font-size:14px}.status strong{display:block;font-size:14px}.status div{min-width:0;flex:1}.status #status-detail{display:block;font-size:13px;margin-top:2px}.assigned-percent{font-weight:730;font-variant-numeric:tabular-nums;white-space:nowrap;font-size:18px}
+.dashboard-grid{display:grid;grid-template-columns:minmax(425px,.9fr) minmax(470px,1.1fr);gap:18px;align-items:start}.panel{border:1px solid var(--edge);border-radius:13px;background:white;box-shadow:0 2px 7px #15314805;min-width:0}.panel-head{padding:21px 22px 13px}.panel-head h3{font-size:19px;line-height:1.2;letter-spacing:-.025em;margin:0;font-weight:730}.controls{overflow:hidden;align-self:stretch;display:flex;flex-direction:column}.controls #channel-controls{padding:0 22px;flex:1}.channel{padding:17px 0 15px;border-bottom:1px solid #e6edf1}.channel:last-child{border-bottom:0}.channel-top{display:flex;align-items:center;justify-content:space-between;gap:12px}.channel-name{display:flex;gap:9px;align-items:center;min-width:0;font-size:15px;font-weight:700}.color-dot{width:11px;height:11px;border-radius:3px;flex:none}.amount-field{display:flex;align-items:center;width:137px;flex:none;background:#f5f8fa;border:1px solid #d0dfe6;border-radius:7px;padding:6px 9px}.amount-field span{font-size:14px;color:#647e90}.amount-field input{border:0;min-width:0;width:100%;background:transparent;text-align:right;font-size:16px;font-weight:650;color:var(--navy);font-variant-numeric:tabular-nums;outline:none}.amount-field:focus-within{outline:2px solid #6aa8bd;outline-offset:2px}.amount-field input:focus-visible{outline:none}.channel-sub{display:flex;justify-content:space-between;gap:7px;color:#647b8b;font-size:13px;margin-top:5px}.channel-sub span:first-child{min-width:0}.channel-sub strong{white-space:nowrap;color:#38576e;font-weight:650}input[type=range]{width:100%;margin:13px 0 0;display:block;appearance:none;-webkit-appearance:none;height:6px;border-radius:9px;background:#e1e9ee;cursor:pointer}input[type=range]::-webkit-slider-thumb{appearance:none;-webkit-appearance:none;height:19px;width:19px;border:3px solid white;background:var(--channel-color,#294c68);box-shadow:0 0 0 1px var(--channel-color,#294c68),0 1px 3px #19364b33;border-radius:50%}input[type=range]::-moz-range-thumb{height:14px;width:14px;border:3px solid white;background:var(--channel-color,#294c68);box-shadow:0 0 0 1px var(--channel-color,#294c68);border-radius:50%}input[type=number]::-webkit-inner-spin-button,input[type=number]::-webkit-outer-spin-button{-webkit-appearance:none;margin:0}input[type=number]{appearance:textfield;-moz-appearance:textfield}
+.controls-footer{border-top:1px solid var(--edge);padding:17px 22px;background:#f9fbfc;border-radius:0 0 13px 13px}.controls-footer button{width:100%;background:white}.controls-footer p{margin:8px 0 0;font-size:13px;color:var(--sub);text-align:center}
+.visuals{display:grid;gap:14px;min-width:0}.chart-panel{padding-bottom:17px;overflow:hidden}.donut-layout{display:grid;grid-template-columns:minmax(155px,.9fr) minmax(200px,1fr);align-items:center;gap:20px;padding:10px 23px 8px}.donut{border-radius:50%;width:min(100%,222px);aspect-ratio:1;display:grid;place-items:center;margin:auto;background:conic-gradient(#294c68 0% 30%,#437e9c 30% 60%,#21867f 60% 85%,#8396a9 85% 95%,#d5a753 95% 100%);box-shadow:0 0 0 1px #dce5eb22}.donut-core{width:70%;aspect-ratio:1;border-radius:50%;background:white;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:8px;overflow:hidden}.donut-core span{font-size:12px;color:var(--sub)}.donut-core strong{font-size:clamp(15px,1.8vw,23px);color:var(--navy);letter-spacing:-.04em;font-variant-numeric:tabular-nums;margin-top:3px;max-width:100%;overflow:hidden;text-overflow:ellipsis}.legend{margin:0;padding:0;list-style:none;display:grid;gap:11px}.legend li{display:grid;grid-template-columns:10px minmax(0,1fr) auto;align-items:center;gap:8px;font-size:13px;color:#496476}.legend strong{font-weight:720;color:var(--navy);font-variant-numeric:tabular-nums}.legend .color-dot{width:10px;height:10px}.bar-panel .panel-head{padding-bottom:10px}.bars{display:grid;gap:14px;padding:4px 22px 0}.bar-label{display:flex;align-items:center;justify-content:space-between;gap:8px;color:var(--ink);font-size:13px;font-weight:600;margin-bottom:5px}.bar-label span:last-child{color:#466479;font-weight:680;white-space:nowrap;font-variant-numeric:tabular-nums}.bar-track{height:13px;background:#eaf0f4;border-radius:4px;overflow:hidden}.bar-fill{height:100%;border-radius:4px;transition:width .18s ease}.axis-label{display:flex;justify-content:space-between;color:#748a99;font-size:12px;margin:9px 22px 0}
+.rationale{margin-top:18px;scroll-margin-top:20px}.rationale .panel-head{padding-bottom:20px}.rationale-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));padding:0 22px 22px;gap:13px}.reason{padding:15px 14px 14px;background:#f6f9fa;border:1px solid #e3ebef;border-radius:9px}.reason-top{display:flex;justify-content:space-between;align-items:start;gap:5px}.reason h4{font-size:14px;line-height:1.25;margin:0;display:flex;align-items:center;gap:6px;font-weight:700}.reason .base-share{font-size:13px;font-weight:700;color:#486579;white-space:nowrap}.reason p{font-size:13px;line-height:1.5;color:var(--sub);margin:10px 0;min-height:60px}.reason .indicator{border-top:1px solid #dde6eb;padding-top:8px;font-size:12px;line-height:1.4;color:#466678}.indicator b{color:var(--ink);display:block;font-size:12px;margin-bottom:3px}.decision{display:flex;align-items:flex-start;gap:13px;background:#e9f3f2;border-top:1px solid #d3e6e3;padding:17px 22px;border-radius:0 0 13px 13px;color:#255c58}.decision-icon{background:#cce6e2;border:1px solid #c3dfd9;border-radius:9px;display:grid;place-items:center;width:36px;height:36px;font-size:19px;font-weight:650;flex:none}.decision strong{font-size:15px}.decision p{margin:3px 0 0;font-size:14px}.context{margin-top:18px;border:1px solid var(--edge);border-radius:10px;background:#f8fbfc;padding:14px 18px;color:var(--sub);font-size:14px}.context summary{cursor:pointer;font-weight:650;color:var(--ink)}.context p{margin:12px 0 0}.context a{color:#2a718d;text-underline-offset:3px}
+footer{border-top:1px solid #d8e3ea;background:#e6eef2;color:#577185;font-size:13px}.footer-inner{max-width:1440px;margin:auto;display:flex;justify-content:space-between;gap:16px;padding:20px 32px;flex-wrap:wrap}.footer-inner strong{color:var(--ink)}
+@media (max-width:1150px){.dashboard-grid{grid-template-columns:minmax(340px,.9fr) minmax(370px,1.1fr)}.rationale-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.reason p{min-height:42px}.metric{padding:15px 13px}.donut-layout{gap:14px;padding:8px 17px}.legend li{font-size:12px}.donut{width:min(100%,180px)}}
+@media (max-width:900px){.nav-inner,.shell{padding-left:22px;padding-right:22px}.intro{grid-template-columns:1fr;gap:17px;margin-bottom:25px}.desktop-break{display:none}.original-brief{padding:17px 20px}.brief-bar{max-width:420px}.metrics{grid-template-columns:repeat(2,minmax(0,1fr))}.dashboard-grid{grid-template-columns:1fr}.donut-layout{grid-template-columns:minmax(150px,0.85fr) minmax(180px,1fr);max-width:640px;margin:auto;gap:30px}.donut{width:min(100%,210px)}.donut-core strong{font-size:22px}.legend li{font-size:14px}.metric strong{font-size:30px}.budget-field{font-size:28px}}
+@media (max-width:600px){.nav-inner{padding:12px 15px;gap:10px}.brand{gap:8px}.mark{width:38px;height:38px;font-size:15px}.brand strong{font-size:14px}.brand small{font-size:11px}.nav-link{display:none}.top-download{font-size:12px;padding:8px 9px}.shell{padding:21px 13px}.intro h1{font-size:34px}.intro p{font-size:15px}.eyebrow{font-size:11px}.case-details{font-size:13px;gap:8px 14px}.original-brief{padding:14px 15px}.section-head{align-items:flex-start;flex-direction:column;gap:10px}.section-head h2{font-size:22px}.section-head button{width:100%}.metrics{gap:8px}.metric{min-height:108px;padding:12px 10px;border-radius:9px}.metric-label,.metric label{font-size:12px;line-height:1.25;min-height:25px;align-items:center}.metric strong{font-size:22px}.metric small{font-size:11px;line-height:1.3}.edit-label{font-size:9px;padding:2px 3px}.budget-field{font-size:21px;padding:4px}.status{padding:10px;gap:8px}.status #status-detail{font-size:12px}.assigned-percent{font-size:15px}.panel-head{padding:17px 14px 10px}.panel-head h3{font-size:18px}.panel-head p{font-size:13px}.controls #channel-controls{padding:0 14px}.channel{padding:14px 0}.channel-name{font-size:14px;gap:6px}.amount-field{width:119px;padding:5px 7px}.amount-field input{font-size:15px}.channel-sub{font-size:12px}.controls-footer{padding:13px 14px}.controls-footer p{font-size:12px}.donut-layout{grid-template-columns:1fr;gap:18px;padding:6px 17px}.donut{width:190px}.donut-core strong{font-size:20px}.legend{gap:9px;padding:0 6px}.legend li{font-size:13px}.bars{padding:4px 14px 0}.bar-label{font-size:12px}.axis-label{margin:9px 14px 0}.rationale-grid{grid-template-columns:1fr;padding:0 14px 14px;gap:9px}.reason{padding:13px}.reason p{min-height:0;margin:8px 0}.decision{padding:14px;gap:9px}.decision p{font-size:13px}.footer-inner{padding:16px 14px;gap:6px}.footer-inner span{display:block}.context{padding:12px 14px}.metric strong,.budget-field{max-width:100%;overflow:hidden;text-overflow:ellipsis}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="nav-inner">
+    <a href="#inicio" class="brand" aria-label="Inicio de Constanza Alvarenga">
+      <span class="mark">CA</span><span><strong>Constanza Alvarenga</strong><small>Portfolio de Finanzas y Marketing</small></span>
+    </a>
+    <a class="nav-link" href="#criterio">Criterio de inversión</a>
+    <button class="secondary top-download" id="download" type="button">Exportar escenario</button>
+  </div>
+</header>
+<main id="inicio" class="shell">
+  <section class="intro">
+    <div>
+      <span class="eyebrow">CASO PRÁCTICO · PLANIFICACIÓN PRESUPUESTARIA</span>
+      <h1>¿Cómo invertirías<br class="desktop-break"> <span>$1 millón en Marketing?</span></h1>
+      <p>Mi propuesta para una campaña digital de una marca ficticia de bebidas sin alcohol en Argentina. Cambiá los montos y compará las consecuencias de tu decisión.</p>
+      <div class="case-details"><span><strong>Público:</strong> 20–40 años</span><span><strong>Duración:</strong> 30 días</span><span><strong>Objetivo:</strong> notoriedad y consideración</span></div>
+    </div>
+    <aside class="original-brief">
+      <div class="brief-title"><span class="brief-mark">CA</span><div><strong>Mi propuesta original</strong><small>Escenario de referencia</small></div></div>
+      <p>Priorizar Instagram y streaming por igual, reforzar la presencia en dispositivos móviles y mantener una reserva para optimizar la campaña.</p>
+      <div class="brief-bar" aria-label="30% Instagram, 30% streaming, 25% display, 10% YouTube, 5% reserva"><span style="width:30%;background:#294c68"></span><span style="width:30%;background:#437e9c"></span><span style="width:25%;background:#21867f"></span><span style="width:10%;background:#8396a9"></span><span style="width:5%;background:#d5a753"></span></div>
+    </aside>
+  </section>
+  <section class="workspace" aria-label="Simulador de inversión">
+    <div class="section-head">
+      <div><h2>Simulador de presupuesto</h2><p>Escenario editable, importes en pesos argentinos.</p></div>
+      <button type="button" class="secondary" id="reset"><span class="reset-icon" aria-hidden="true">↻</span> Restablecer propuesta</button>
+    </div>
+    <div class="metrics" aria-label="Indicadores de presupuesto">
+      <div class="metric budget-metric"><label for="budget">Presupuesto inicial <span class="edit-label">Editable</span></label><div class="budget-field"><span>$</span><input id="budget" type="number" inputmode="numeric" min="0" max="1000000000" step="1000" value="1000000" aria-describedby="budget-hint"></div><small id="budget-hint">Monto disponible para distribuir</small></div>
+      <div class="metric"><span class="metric-label">Inversión en medios</span><strong id="media-value">$950.000</strong><small id="media-pct">95% del presupuesto</small></div>
+      <div class="metric"><span class="metric-label">Reserva de optimización</span><strong id="reserve-value">$50.000</strong><small id="reserve-pct">5% sin comprometer</small></div>
+      <div class="metric balance-metric" id="balance-card"><span class="metric-label">Saldo sin asignar</span><strong id="balance-value">$0</strong><small id="balance-hint">Todo el presupuesto asignado</small></div>
+    </div>
+    <div class="status status-ok" id="status" role="status" aria-live="polite"><span class="status-icon" aria-hidden="true">✓</span><div><strong id="status-title">Presupuesto equilibrado</strong><span id="status-detail">Inversión en medios y reserva suman $1.000.000.</span></div><span id="assigned-pct" class="assigned-percent">100%</span></div>
+    <div class="dashboard-grid">
+      <section class="panel controls" aria-label="Asignar presupuesto por actividad">
+        <div class="panel-head"><div><h3>Asigná los recursos</h3><p>Ingresá un importe o mové el control deslizante.</p></div></div>
+        <div id="channel-controls"></div>
+        <div class="controls-footer"><button id="proportional" class="secondary" type="button">Aplicar proporciones originales</button><p>Distribuye el presupuesto vigente respetando el 30/30/25/10/5 de mi propuesta.</p></div>
+      </section>
+      <div class="visuals">
+        <section class="panel chart-panel" aria-label="Gráfico de distribución">
+          <div class="panel-head"><div><h3>Distribución de la inversión</h3><p>Participación sobre el total asignado.</p></div></div>
+          <div class="donut-layout">
+            <div id="donut" class="donut" role="img" aria-label="Distribución porcentual de inversión"><div class="donut-core"><span>Total asignado</span><strong id="donut-total">$1.000.000</strong></div></div>
+            <ul class="legend" id="legend"></ul>
+          </div>
+        </section>
+        <section class="panel chart-panel bar-panel" aria-label="Gráfico de barras de inversiones por actividad">
+          <div class="panel-head"><div><h3>Inversión por actividad</h3><p>Monto en ARS y porcentaje del presupuesto inicial.</p></div></div>
+          <div id="bars" class="bars"></div>
+          <div class="axis-label"><span>$0</span><span id="axis-max">$1.000.000</span></div>
+        </section>
+      </div>
+    </div>
+    <section class="panel rationale" id="criterio">
+      <div class="panel-head"><div><h2>Mi criterio de inversión</h2><p>La distribución original responde a una estrategia de alcance y afinidad con el público objetivo. La reserva no se compromete hasta medir resultados.</p></div></div>
+      <div class="rationale-grid" id="rationale"></div>
+      <div class="decision"><div class="decision-icon" aria-hidden="true">✓</div><div><strong>Evaluación de la campaña</strong><p>Compararía el alcance, las visualizaciones y las visitas atribuibles. Reasignaría el 5% reservado solo después de revisar los resultados y los costos por canal.</p></div></div>
+    </section>
+    <details class="context"><summary>Supuestos y fuentes de contexto</summary><p>Campaña hipotética de 30 días en Argentina, público de 20 a 40 años. Los importes son decisiones de planificación, no tarifas de medios ni resultados observados. La pauta de YouTube y las integraciones con creadores se consideran compras distintas; display móvil corresponde a banners en aplicaciones y sitios fuera de esas compras.</p><p>Contexto de medios digitales: <a href="https://datareportal.com/reports/digital-2027-argentina" target="_blank" rel="noopener noreferrer">DataReportal — Digital 2027: Argentina</a>, <a href="https://uade.edu.ar/media/xndbif4l/informe-cis-observatorio-de-medios-y-entretenimiento-subir.pdf" target="_blank" rel="noopener noreferrer">UADE — Informe CIS de medios y entretenimiento, 2026</a>. Las fuentes justifican explorar estos formatos, no determinan los montos.</p></details>
+  </section>
+</main>
+<footer><div class="footer-inner"><span><strong>Constanza Alvarenga</strong> · Portfolio profesional</span><span>Caso simulado · Importes ficticios · Herramienta creada con apoyo de IA</span></div></footer>
+<noscript><p style="padding:1rem;text-align:center">Para utilizar el simulador interactivo, activá JavaScript en tu navegador.</p></noscript>
+<script>
+"use strict";
+const channels=[
+ {name:"Instagram",desc:"Pauta segmentada y alcance visual",color:"#294c68",initial:300000,share:30,reason:"Contenido visual y segmentación para construir alcance dentro del público objetivo.",indicator:"Alcance y costo por mil impresiones (CPM)"},
+ {name:"Streaming en vivo",desc:"Integraciones con creadores afines",color:"#437e9c",initial:300000,share:30,reason:"Apostar a formatos en vivo y menciones de creadores afines, sujetos a cotización.",indicator:"Visitas con enlaces de seguimiento (UTM)"},
+ {name:"Display móvil",desc:"Banners en aplicaciones y sitios",color:"#21867f",initial:250000,share:25,reason:"Reforzar la presencia de marca en el celular fuera de las compras de Instagram y YouTube.",indicator:"Impresiones, CPM y tasa de clics (CTR)"},
+ {name:"YouTube",desc:"Pauta de video complementaria",color:"#8396a9",initial:100000,share:10,reason:"Complementar la cobertura con pauta de video y evaluar el rendimiento audiovisual.",indicator:"Visualizaciones y costo por visualización (CPV)"},
+ {name:"Reserva de optimización",desc:"Fondos aún no comprometidos",color:"#d5a753",initial:50000,share:5,reason:"Conservar flexibilidad para reasignar fondos al canal que muestre mejores resultados.",indicator:"Reserva disponible y criterios de reasignación"}
+];
+const originalBudget=1000000, maxValue=1000000000;
+let budget=originalBudget, amounts=channels.map(c=>c.initial);
+const $=id=>document.getElementById(id);
+const money=n=>new Intl.NumberFormat("es-AR",{style:"currency",currency:"ARS",maximumFractionDigits:0}).format(n);
+const percentage=(part,total)=>total>0 ? new Intl.NumberFormat("es-AR",{maximumFractionDigits:1}).format(part/total*100)+"%" : "—";
+function number(v){const n=Number(v);return Number.isFinite(n)?Math.max(0,Math.min(maxValue,Math.round(n))):0}
+const controls=$("channel-controls"),legend=$("legend"),bars=$("bars"),rationale=$("rationale");
+channels.forEach((ch,i)=>{
+ const el=document.createElement("div");el.className="channel";
+ el.innerHTML='<div class="channel-top"><label class="channel-name" for="amount-'+i+'"><span class="color-dot" style="background:'+ch.color+'"></span>'+ch.name+'</label><div class="amount-field"><span>$</span><input id="amount-'+i+'" type="number" inputmode="numeric" min="0" max="'+maxValue+'" step="1" value="'+ch.initial+'" aria-label="Importe para '+ch.name+'"></div></div><div class="channel-sub"><span>'+ch.desc+'</span><strong id="pct-'+i+'">'+ch.share+'%</strong></div><input id="range-'+i+'" type="range" min="0" max="1000000" step="1" value="'+ch.initial+'" aria-label="Distribución de presupuesto para '+ch.name+'" style="--channel-color:'+ch.color+'">';
+ controls.appendChild(el);
+ const li=document.createElement("li");li.innerHTML='<span class="color-dot" style="background:'+ch.color+'"></span><span>'+ch.name+'</span><strong id="leg-'+i+'">'+ch.share+'%</strong>';legend.appendChild(li);
+ const b=document.createElement("div");b.innerHTML='<div class="bar-label"><span>'+ch.name+'</span><span id="bar-label-'+i+'"></span></div><div class="bar-track"><div class="bar-fill" id="bar-'+i+'" style="background:'+ch.color+';width:'+ch.share+'%"></div></div>';bars.appendChild(b);
+ const reason=document.createElement("article");reason.className="reason";reason.innerHTML='<div class="reason-top"><h4><span class="color-dot" style="background:'+ch.color+'"></span>'+ch.name+'</h4><span class="base-share">'+ch.share+'%</span></div><p>'+ch.reason+'</p><div class="indicator"><b>Indicador</b>'+ch.indicator+'</div>';rationale.appendChild(reason);
+ $("amount-"+i).addEventListener("input",e=>{amounts[i]=number(e.target.value);if(e.target.value!==""&&(Number(e.target.value)<0||Number(e.target.value)>maxValue))e.target.value=amounts[i];render(i)});
+ $("amount-"+i).addEventListener("blur",e=>{e.target.value=amounts[i]});
+ $("range-"+i).addEventListener("input",e=>{amounts[i]=number(e.target.value);render()});
+});
+function render(editing=-1){
+ const media=amounts.slice(0,4).reduce((a,b)=>a+b,0),reserve=amounts[4],assigned=media+reserve,balance=budget-assigned;
+ $("media-value").textContent=money(media);$("media-pct").textContent=percentage(media,budget)+" del presupuesto";
+ $("reserve-value").textContent=money(reserve);$("reserve-pct").textContent=percentage(reserve,budget)+" sin comprometer";
+ $("balance-value").textContent=money(balance);$("balance-card").className="metric balance-metric"+(balance<0?" negative":balance>0?" positive":"");
+ const status=$("status"), icon=status.querySelector(".status-icon");
+ if(budget===0&&assigned===0){status.className="status status-empty";icon.textContent="!";$("status-title").textContent="Definí un presupuesto";$("status-detail").textContent="Ingresá un monto disponible para comenzar.";$("balance-hint").textContent="Sin presupuesto";}
+ else if(balance<0){status.className="status status-over";icon.textContent="!";$("status-title").textContent="El escenario supera el presupuesto";$("status-detail").textContent="Reducí la asignación en "+money(-balance)+" para equilibrar el escenario.";$("balance-hint").textContent="Exceso de asignación";}
+ else if(balance>0){status.className="status status-open";icon.textContent="i";$("status-title").textContent="Queda presupuesto por distribuir";$("status-detail").textContent="Tenés "+money(balance)+" disponibles para asignar a medios o reserva.";$("balance-hint").textContent="Disponible para distribuir";}
+ else{status.className="status status-ok";icon.textContent="✓";$("status-title").textContent="Presupuesto equilibrado";$("status-detail").textContent="Inversión en medios y reserva suman "+money(assigned)+".";$("balance-hint").textContent="Todo el presupuesto asignado";}
+ $("assigned-pct").textContent=percentage(assigned,budget);
+ $("donut-total").textContent=money(assigned);
+ let cursor=0;const segments=channels.map((c,i)=>{const start=cursor;cursor+=assigned?amounts[i]/assigned*100:0;return c.color+" "+start+"% "+cursor+"%"});
+ $("donut").style.background=assigned?"conic-gradient("+segments.join(",")+")":"#e4ecf1";
+ $("donut").setAttribute("aria-label",assigned?channels.map((c,i)=>c.name+": "+percentage(amounts[i],assigned)).join("; "):"Sin inversión asignada");
+ const scale=Math.max(1,budget,...amounts);$("axis-max").textContent=money(scale);
+ channels.forEach((ch,i)=>{
+  if(editing!==i)$("amount-"+i).value=amounts[i];
+  const range=$("range-"+i);range.max=scale;range.step=scale>=100000?1000:scale>=10000?100:1;range.value=amounts[i];range.style.background="linear-gradient(to right,"+ch.color+" 0 "+(amounts[i]/scale*100)+"%,#e1e9ee "+(amounts[i]/scale*100)+"% 100%)";range.setAttribute("aria-valuetext",money(amounts[i]));
+  $("pct-"+i).textContent=percentage(amounts[i],budget);
+  $("leg-"+i).textContent=percentage(amounts[i],assigned);
+  $("bar-"+i).style.width=(amounts[i]/scale*100)+"%";
+  $("bar-label-"+i).textContent=money(amounts[i])+" · "+percentage(amounts[i],budget);
+ });
+}
+$("budget").addEventListener("input",e=>{budget=number(e.target.value);if(e.target.value!==""&&(Number(e.target.value)<0||Number(e.target.value)>maxValue))e.target.value=budget;render()});
+$("budget").addEventListener("blur",e=>{e.target.value=budget});
+$("reset").addEventListener("click",()=>{budget=originalBudget;amounts=channels.map(c=>c.initial);$("budget").value=budget;render()});
+$("proportional").addEventListener("click",()=>{amounts=channels.map(c=>Math.floor(budget*c.share/100));amounts[4]+=budget-amounts.reduce((a,b)=>a+b,0);render()});
+$("download").addEventListener("click",()=>{const assigned=amounts.reduce((a,b)=>a+b,0);const rows=[["Simulador de inversión de Marketing — Constanza Alvarenga"],["Caso simulado","ARS"],["Presupuesto",budget],["Actividad","Monto (ARS)","Porcentaje del presupuesto"],...channels.map((c,i)=>[c.name,amounts[i],budget?((amounts[i]/budget*100).toFixed(2).replace(".",",")+"%"):"n.a."]),["Inversión en medios",amounts.slice(0,4).reduce((a,b)=>a+b,0)],["Reserva",amounts[4]],["Total asignado",assigned],["Saldo sin asignar",budget-assigned]];const csv=rows.map(row=>row.map(v=>'"'+String(v).replaceAll('"','""')+'"').join(";")).join("\r\n");const blob=new Blob(["\ufeff",csv],{type:"text/csv;charset=utf-8;"});const url=URL.createObjectURL(blob);const a=document.createElement("a");a.href=url;a.download="Escenario_marketing_Constanza_Alvarenga.csv";a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)});
+render();
+
+</script>
+</body>
+</html>
